@@ -367,8 +367,12 @@ test('hostile lines: unknown values ignored, endless line closes the connection'
 });
 
 test('a command waiting past its deadline is dropped, never sent late', async (t) => {
+  // The first command uses the whole answer timeout (280 ms), which leaves
+  // under the 50 ms the code needs to send a line (300 - 280 = 20 ms): a
+  // margin of 30 ms. At 250 ms the second command had exactly 50 ms left and
+  // was sent or dropped depending on the millisecond the timer fired.
   const { fake, gladys, id } = await setup(t, {
-    timings: { commandBudget: 300, answerTimeout: 250 },
+    timings: { commandBudget: 300, answerTimeout: 280 },
   });
   const main = await createDevice(gladys, id);
   fake.cfg.silent = true;
