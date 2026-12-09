@@ -43,8 +43,7 @@ Architecture, rules and decisions: [CLAUDE.md](CLAUDE.md) and
 
 The YNCA protocol logic is ported from
 [ynca](https://github.com/mvdwetering/ynca) by Michel van de Wetering (MIT),
-see [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md). Yamaha, AVENTAGE and
-MusicCast are trademarks of Yamaha Corporation.
+see [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md). Yamaha, AVENTAGE and MusicCast and their logos are trademarks of Yamaha Corporation. This integration is unofficial and is not affiliated with, endorsed or sponsored by Yamaha Corporation.
 
 ## License
 

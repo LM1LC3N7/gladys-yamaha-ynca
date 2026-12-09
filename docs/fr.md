@@ -134,6 +134,4 @@ connecté ou non, modèle, et marche, volume et entrée de chaque zone.
 
 Le protocole YNCA est porté de la bibliothèque
 [ynca](https://github.com/mvdwetering/ynca) de Michel van de Wetering (MIT),
-celle de l'intégration Home Assistant `yamaha_ynca`. Intégration non
-officielle, sans lien avec Yamaha. Yamaha, AVENTAGE et MusicCast sont des
-marques de Yamaha Corporation.
+celle de l'intégration Home Assistant `yamaha_ynca`. Yamaha, AVENTAGE et MusicCast et leurs logos sont des marques de Yamaha Corporation. Cette intégration est non officielle, sans lien avec Yamaha Corporation ni approuvée par Yamaha Corporation.

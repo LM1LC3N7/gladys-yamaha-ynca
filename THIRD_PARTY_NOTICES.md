@@ -44,3 +44,5 @@ CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 The structure of the app, the command queue and budget, the volume cap, the
 `/data` store and the handler wiring follow integrations of the same author,
 under the Apache License 2.0 of this repository.
+
+Yamaha, AVENTAGE and MusicCast and their logos are trademarks of Yamaha Corporation. This integration is unofficial and is not affiliated with, endorsed or sponsored by Yamaha Corporation.

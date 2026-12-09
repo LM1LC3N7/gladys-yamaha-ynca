@@ -51,6 +51,7 @@ up to date at the end of every milestone.
 
 ## Decisions
 
+- **Logo (2026-12-09)**: official logo taken from the header of https://www.yamaha.com/en/ (logo_yamaha_waves.svg); /en/terms-of-use/ only has a general content clause (and a ban on using the logo as part of a link, which the cover is not); holder Yamaha Corporation read in the footer of the Yamaha sites. Trademark notice completed (logos added).
 - Forum: no dedicated topic, no post from this module's work; one recap per
   wave in /t/10385, posted by the main session.
 - Reuse: mvdwetering/ynca 6.2.1 (MIT, 2026-08-23, the library of the
